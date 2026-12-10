@@ -273,7 +273,7 @@ class MediaError extends Error {
 isMediaCancellation(error: unknown): boolean;
 ```
 
-Import the class explicitly to distinguish it from the native DOM `MediaError`. The old `BrowserMediaError` export remains a deprecated alias of the same constructor; the diagnostic `name` remains `"BrowserMediaError"` for compatibility.
+Import the class explicitly to distinguish it from the native DOM `MediaError`. Its diagnostic `name` is `"MediaError"`.
 
 ```typescript
 new MediaError("invalid-options", "Invalid media configuration", undefined, "file-selection");
